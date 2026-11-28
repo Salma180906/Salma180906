@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><img src="hello-night.svg" width="640" alt="Hi, I’m Salma M. Software Systems student, full-stack builder, exploring AI and machine learning."></picture>
+<picture><img src="hello-night.svg" width="640"></picture>
 
 <picture><img src="about.svg" width="640" alt="Integrated M.Sc. Software Systems at Coimbatore Institute of Technology, 2024 to 2029. Software Development Intern at LearnLike EdTech, June to September 2026. Python Full Stack and GenAI training with Revature and CIT, January to March 2026."></picture>
 
